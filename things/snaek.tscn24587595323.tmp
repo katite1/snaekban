@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://ccf4djdspe6xj"]
+
+[ext_resource type="Script" uid="uid://c0k3kgg1jfo0a" path="res://things/snaek.gd" id="1_08348"]
+[ext_resource type="Texture2D" uid="uid://btokmhx7km76v" path="res://assets/snaek.png" id="1_swjir"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
+size = Vector2(4, 4)
+
+[node name="Snaek" type="Node2D" unique_id=1424591286]
+script = ExtResource("1_08348")
+
+[node name="SpriteRotationPoint" type="Node2D" parent="." unique_id=1669080911]
+position = Vector2(4, 4)
+
+[node name="Sprite" type="Sprite2D" parent="SpriteRotationPoint" unique_id=1668873387]
+texture = ExtResource("1_swjir")
+centered = false
+offset = Vector2(-4, -4)
+
+[node name="ItemArea" type="Area2D" parent="." unique_id=880854135]
+position = Vector2(4, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ItemArea" unique_id=1903786394]
+shape = SubResource("RectangleShape2D_0xm2m")

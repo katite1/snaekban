@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://rgjlvw6apnas"]
+
+[ext_resource type="Texture2D" uid="uid://cxbf6ns0ht75e" path="res://assets/frut.png" id="1_o1k3o"]
+[ext_resource type="Script" uid="uid://cl8q2u07flld8" path="res://things/frut.gd" id="1_x1mha"]
+
+[node name="Frut" type="Node2D" unique_id=411020136]
+script = ExtResource("1_x1mha")
+
+[node name="SpriteOffset" type="Node2D" parent="." unique_id=674488746]
+position = Vector2(4, 4)
+
+[node name="Sprite" type="Sprite2D" parent="SpriteOffset" unique_id=688584883]
+texture = ExtResource("1_o1k3o")

@@ -1,0 +1,42 @@
+[gd_scene format=4 uid="uid://dqjkjql6mo8ox"]
+
+[ext_resource type="Script" uid="uid://cfl3fytx3olt1" path="res://snaekban.gd" id="1_qlf6b"]
+[ext_resource type="Texture2D" uid="uid://hmo2nap2wxyt" path="res://assets/wall.png" id="2_ju3oa"]
+[ext_resource type="PackedScene" uid="uid://ccf4djdspe6xj" path="res://things/snaek.tscn" id="3_6m8fj"]
+[ext_resource type="PackedScene" uid="uid://cpmjra5gmqxsk" path="res://things/box.tscn" id="4_iml60"]
+[ext_resource type="PackedScene" uid="uid://rgjlvw6apnas" path="res://things/frut.tscn" id="5_pjcgy"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0xm2m"]
+texture = ExtResource("2_ju3oa")
+texture_region_size = Vector2i(8, 8)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4, -4, 4, -4, 4, 4, -4, 4)
+
+[sub_resource type="TileSet" id="TileSet_1bvp3"]
+tile_size = Vector2i(8, 8)
+physics_layer_0/collision_layer = 2
+physics_layer_0/collision_mask = 0
+sources/1 = SubResource("TileSetAtlasSource_0xm2m")
+
+[node name="Snaekban" type="Node2D" unique_id=1945797986]
+script = ExtResource("1_qlf6b")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=571484624]
+tile_map_data = PackedByteArray("AAADAAgAAQAAAAAAAAADAAkAAQAAAAAAAAADAAsAAQAAAAAAAAAFAAkAAQAAAAAAAAACAAkAAQAAAAAAAAACAAsAAQAAAAAAAAAEAAwAAQAAAAAAAAAEAAsAAQAAAAAAAAAFAAwAAQAAAAAAAAAHAAwAAQAAAAAAAAAGAAwAAQAAAAAAAAAIAAgAAQAAAAAAAAAIAAkAAQAAAAAAAAAIAAoAAQAAAAAAAAAIAAsAAQAAAAAAAAAIAAwAAQAAAAAAAAAHAAgAAQAAAAAAAAAIAAcAAQAAAAAAAAAHAAcAAQAAAAAAAAAGAAcAAQAAAAAAAAAFAAcAAQAAAAAAAAAEAAcAAQAAAAAAAAADAAcAAQAAAAAAAAACAAoAAQAAAAAAAAA=")
+tile_set = SubResource("TileSet_1bvp3")
+
+[node name="Snaek" parent="." unique_id=1424591286 instance=ExtResource("3_6m8fj")]
+position = Vector2(56, 72)
+is_head = true
+
+[node name="Box3" parent="." unique_id=123919389 instance=ExtResource("4_iml60")]
+position = Vector2(40, 80)
+
+[node name="Frut4" parent="." unique_id=411020136 instance=ExtResource("5_pjcgy")]
+position = Vector2(48, 80)
+
+[node name="Frut2" parent="." unique_id=59259244 instance=ExtResource("5_pjcgy")]
+position = Vector2(40, 88)
+
+[node name="Frut3" parent="." unique_id=752234950 instance=ExtResource("5_pjcgy")]
+position = Vector2(24, 80)

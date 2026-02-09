@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cpmjra5gmqxsk"]
+
+[ext_resource type="Script" uid="uid://bcjmoiu7ppmq2" path="res://things/box.gd" id="1_2ftq6"]
+[ext_resource type="Texture2D" uid="uid://ciylfd0k5rxyk" path="res://assets/box.png" id="1_grsui"]
+
+[node name="Box" type="Node2D" unique_id=123919389]
+script = ExtResource("1_2ftq6")
+
+[node name="SpriteOffset" type="Node2D" parent="." unique_id=1099876042]
+position = Vector2(4, 4)
+
+[node name="Sprite" type="Sprite2D" parent="SpriteOffset" unique_id=1780327418]
+texture = ExtResource("1_grsui")

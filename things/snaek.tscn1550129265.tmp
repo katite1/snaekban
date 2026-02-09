@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ccf4djdspe6xj"]
+
+[ext_resource type="Script" uid="uid://c0k3kgg1jfo0a" path="res://things/snaek.gd" id="1_08348"]
+[ext_resource type="Texture2D" uid="uid://btokmhx7km76v" path="res://assets/snaek.png" id="1_swjir"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
+size = Vector2(4, 4)
+
+[node name="Snaek" type="AnimatableBody2D" unique_id=1524813023 node_paths=PackedStringArray("sprite")]
+collision_mask = 3
+script = ExtResource("1_08348")
+sprite = NodePath("Sprite")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1668873387]
+texture = ExtResource("1_swjir")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1869023734]
+position = Vector2(4, 4)
+shape = SubResource("RectangleShape2D_0xm2m")

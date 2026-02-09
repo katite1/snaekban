@@ -1,0 +1,27 @@
+[gd_scene format=4 uid="uid://ctg5mxtmykd84"]
+
+[ext_resource type="Script" uid="uid://c3gee8ylo3qrl" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://ccf4djdspe6xj" path="res://things/snaek.tscn" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://hmo2nap2wxyt" path="res://assets/wall.png" id="2_0xm2m"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0xm2m"]
+texture = ExtResource("2_0xm2m")
+texture_region_size = Vector2i(8, 8)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4, -4, 4, -4, 4, 4, -4, 4)
+
+[sub_resource type="TileSet" id="TileSet_1bvp3"]
+tile_size = Vector2i(8, 8)
+physics_layer_0/collision_layer = 2
+physics_layer_0/collision_mask = 0
+sources/1 = SubResource("TileSetAtlasSource_0xm2m")
+
+[node name="Node2D" type="Node2D" unique_id=1886230680]
+script = ExtResource("1_h2yge")
+
+[node name="StaticBody2D" parent="." unique_id=1675590319 instance=ExtResource("1_ig7tw")]
+position = Vector2(24, 24)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1410673164]
+tile_map_data = PackedByteArray("AAACAAYAAQAAAAAAAAADAAYAAQAAAAAAAAAEAAYAAQAAAAAAAAAFAAYAAQAAAAAAAAAGAAYAAQAAAAAAAAAHAAYAAQAAAAAAAAAHAAMAAQAAAAAAAAAHAAQAAQAAAAAAAAAHAAUAAQAAAAAAAAAGAAIAAQAAAAAAAAAHAAIAAQAAAAAAAAAHAAEAAQAAAAAAAAAEAAAAAQAAAAAAAAADAAAAAQAAAAAAAAADAAEAAQAAAAAAAAA=")
+tile_set = SubResource("TileSet_1bvp3")
